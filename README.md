@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 39 exercises completed (14 concept · 25 practice) — last updated 2026-11-27.
+**Progress:** 40 exercises completed (15 concept · 25 practice) — last updated 2026-11-30.
 
 ## Concept exercises
 
@@ -25,6 +25,7 @@ Guided exercises that each introduce one Go language feature, in track order.
 | [Blackjack](solutions/go/blackjack/1/) | `conditionals-switch` |
 | [Cars Assemble](solutions/go/cars-assemble/1/) | `arithmetic-operators`, `numbers` |
 | [Vehicle Purchase](solutions/go/vehicle-purchase/1/) | `comparison`, `conditionals-if` |
+| [Gross Store](solutions/go/gross-store/1/) | `maps` |
 | [Lasagna Master](solutions/go/lasagna-master/1/) | `functions` |
 | [Need For Speed](solutions/go/need-for-speed/1/) | `structs` |
 | [Bird Watcher](solutions/go/bird-watcher/1/) | `for-loops` |
