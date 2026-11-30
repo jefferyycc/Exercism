@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 40 exercises completed (15 concept · 25 practice) — last updated 2026-11-30.
+**Progress:** 41 exercises completed (15 concept · 26 practice) — last updated 2026-11-30.
 
 ## Concept exercises
 
@@ -61,6 +61,7 @@ Open-ended problems that apply those concepts, sorted by Exercism's difficulty r
 | [Phone Number](solutions/go/phone-number/1/) | 3 | `string-formatting` |
 | [Protein Translation](solutions/go/protein-translation/1/) | 3 | `slices` |
 | [Sum of Multiples](solutions/go/sum-of-multiples/1/) | 3 | `variadic-functions` |
+| [Word Count](solutions/go/word-count/1/) | 3 | `maps` |
 | [Baffling Birthdays](solutions/go/baffling-birthdays/1/) | 4 | `randomness` |
 | [Ledger](solutions/go/ledger/1/) | 5 | `string-formatting` |
 | [Linked List](solutions/go/linked-list/1/) | 5 | `generics`, `variadic-functions` |
