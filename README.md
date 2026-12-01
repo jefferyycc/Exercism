@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 41 exercises completed (15 concept · 26 practice) — last updated 2026-11-30.
+**Progress:** 42 exercises completed (16 concept · 26 practice) — last updated 2026-12-01.
 
 ## Concept exercises
 
@@ -23,6 +23,7 @@ Guided exercises that each introduce one Go language feature, in track order.
 | [Party Robot](solutions/go/party-robot/1/) | `string-formatting`, `packages` |
 | [Weather Forecast](solutions/go/weather-forecast/1/) | `comments` |
 | [Blackjack](solutions/go/blackjack/1/) | `conditionals-switch` |
+| [Booking up for Beauty](solutions/go/booking-up-for-beauty/1/) | `time` |
 | [Cars Assemble](solutions/go/cars-assemble/1/) | `arithmetic-operators`, `numbers` |
 | [Vehicle Purchase](solutions/go/vehicle-purchase/1/) | `comparison`, `conditionals-if` |
 | [Gross Store](solutions/go/gross-store/1/) | `maps` |
