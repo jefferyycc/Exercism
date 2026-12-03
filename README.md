@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 43 exercises completed (16 concept · 27 practice) — last updated 2026-12-02.
+**Progress:** 44 exercises completed (16 concept · 28 practice) — last updated 2026-12-02.
 
 ## Concept exercises
 
@@ -68,6 +68,7 @@ Open-ended problems that apply those concepts, sorted by Exercism's difficulty r
 | [Ledger](solutions/go/ledger/1/) | 5 | `string-formatting` |
 | [Linked List](solutions/go/linked-list/1/) | 5 | `generics`, `variadic-functions` |
 | [POV](solutions/go/pov/1/) | 6 | `variadic-functions` |
+| [Swift Scheduling](solutions/go/swift-scheduling/1/) | 7 | `time` |
 <!-- PROGRESS:END -->
 
 ## Running a solution
