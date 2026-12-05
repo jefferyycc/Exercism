@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 44 exercises completed (16 concept · 28 practice) — last updated 2026-12-02.
+**Progress:** 45 exercises completed (17 concept · 28 practice) — last updated 2026-12-05.
 
 ## Concept exercises
 
@@ -31,6 +31,7 @@ Guided exercises that each introduce one Go language feature, in track order.
 | [Need For Speed](solutions/go/need-for-speed/1/) | `structs` |
 | [Bird Watcher](solutions/go/bird-watcher/1/) | `for-loops` |
 | [Card Tricks](solutions/go/card-tricks/1/) | `slices`, `variadic-functions` |
+| [Chessboard](solutions/go/chessboard/1/) | `range-iteration`, `type-definitions` |
 | [Welcome To Tech Palace!](solutions/go/welcome-to-tech-palace/1/) | `strings`, `strings-package` |
 | [Interest is Interesting](solutions/go/interest-is-interesting/1/) | `floating-point-numbers` |
 | [Animal Magic](solutions/go/animal-magic/1/) | `randomness` |
