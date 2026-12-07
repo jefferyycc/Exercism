@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 46 exercises completed (18 concept · 28 practice) — last updated 2026-12-06.
+**Progress:** 47 exercises completed (19 concept · 28 practice) — last updated 2026-12-07.
 
 ## Concept exercises
 
@@ -29,6 +29,7 @@ Guided exercises that each introduce one Go language feature, in track order.
 | [Gross Store](solutions/go/gross-store/1/) | `maps` |
 | [Lasagna Master](solutions/go/lasagna-master/1/) | `functions` |
 | [Need For Speed](solutions/go/need-for-speed/1/) | `structs` |
+| [Jedlik's Toys](solutions/go/jedliks-toys/1/) | `methods` |
 | [Bird Watcher](solutions/go/bird-watcher/1/) | `for-loops` |
 | [Card Tricks](solutions/go/card-tricks/1/) | `slices`, `variadic-functions` |
 | [Chessboard](solutions/go/chessboard/1/) | `range-iteration`, `type-definitions` |
