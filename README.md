@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 47 exercises completed (19 concept · 28 practice) — last updated 2026-12-07.
+**Progress:** 48 exercises completed (19 concept · 29 practice) — last updated 2026-12-08.
 
 ## Concept exercises
 
@@ -60,6 +60,7 @@ Open-ended problems that apply those concepts, sorted by Exercism's difficulty r
 | [Clock](solutions/go/clock/1/) | 3 | `string-formatting` |
 | [ETL](solutions/go/etl/1/) | 3 | `for-loops`, `slices` |
 | [Gigasecond](solutions/go/gigasecond/1/) | 3 | `packages` |
+| [High Scores](solutions/go/high-scores/1/) | 3 | `methods` |
 | [ISBN Verifier](solutions/go/isbn-verifier/1/) | 3 | `arithmetic-operators` |
 | [List Ops](solutions/go/list-ops/1/) | 3 | `first-class-functions`, `slices` |
 | [Phone Number](solutions/go/phone-number/1/) | 3 | `string-formatting` |
