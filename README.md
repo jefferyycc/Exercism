@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 49 exercises completed (19 concept · 30 practice) — last updated 2026-12-09.
+**Progress:** 50 exercises completed (20 concept · 30 practice) — last updated 2026-12-10.
 
 ## Concept exercises
 
@@ -32,6 +32,7 @@ Guided exercises that each introduce one Go language feature, in track order.
 | [Jedlik's Toys](solutions/go/jedliks-toys/1/) | `methods` |
 | [Bird Watcher](solutions/go/bird-watcher/1/) | `for-loops` |
 | [Card Tricks](solutions/go/card-tricks/1/) | `slices`, `variadic-functions` |
+| [Logs, Logs, Logs!](solutions/go/logs-logs-logs/1/) | `runes` |
 | [Chessboard](solutions/go/chessboard/1/) | `range-iteration`, `type-definitions` |
 | [Welcome To Tech Palace!](solutions/go/welcome-to-tech-palace/1/) | `strings`, `strings-package` |
 | [Election Day](solutions/go/election-day/1/) | `pointers` |
