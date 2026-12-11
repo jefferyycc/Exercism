@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 50 exercises completed (20 concept · 30 practice) — last updated 2026-12-10.
+**Progress:** 51 exercises completed (20 concept · 31 practice) — last updated 2026-12-11.
 
 ## Concept exercises
 
@@ -54,6 +54,7 @@ Open-ended problems that apply those concepts, sorted by Exercism's difficulty r
 | [Hamming](solutions/go/hamming/1/) | 2 | `basics`, `booleans`, `comparison` |
 | [Leap](solutions/go/leap/1/) | 2 | `basics` |
 | [Luhn](solutions/go/luhn/1/) | 2 | `arithmetic-operators`, `for-loops` |
+| [Micro Blog](solutions/go/micro-blog/1/) | 2 | `runes` |
 | [Scrabble Score](solutions/go/scrabble-score/1/) | 2 | `for-loops`, `maps` |
 | [Space Age](solutions/go/space-age/1/) | 2 | `floating-point-numbers` |
 | [Anagram](solutions/go/anagram/1/) | 3 | `slices` |
