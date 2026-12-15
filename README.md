@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 53 exercises completed (21 concept · 32 practice) — last updated 2026-12-14.
+**Progress:** 54 exercises completed (22 concept · 32 practice) — last updated 2026-12-15.
 
 ## Concept exercises
 
@@ -34,6 +34,7 @@ Guided exercises that each introduce one Go language feature, in track order.
 | [Card Tricks](solutions/go/card-tricks/1/) | `slices`, `variadic-functions` |
 | [Logs, Logs, Logs!](solutions/go/logs-logs-logs/1/) | `runes` |
 | [Chessboard](solutions/go/chessboard/1/) | `range-iteration`, `type-definitions` |
+| [Airport Robot](solutions/go/airport-robot/1/) | `interfaces` |
 | [Census](solutions/go/census/1/) | `zero-values` |
 | [Welcome To Tech Palace!](solutions/go/welcome-to-tech-palace/1/) | `strings`, `strings-package` |
 | [Election Day](solutions/go/election-day/1/) | `pointers` |
