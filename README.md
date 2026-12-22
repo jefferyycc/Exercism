@@ -10,7 +10,7 @@ My solutions to the [Exercism Go track](https://exercism.org/tracks/go), kept as
 - Only my solution files live here; the instructions and tests for each exercise are on exercism.org.
 
 <!-- PROGRESS:START -->
-**Progress:** 56 exercises completed (23 concept · 33 practice) — last updated 2026-12-20.
+**Progress:** 57 exercises completed (23 concept · 34 practice) — last updated 2026-12-22.
 
 ## Concept exercises
 
@@ -58,6 +58,7 @@ Open-ended problems that apply those concepts, sorted by Exercism's difficulty r
 | [Leap](solutions/go/leap/1/) | 2 | `basics` |
 | [Luhn](solutions/go/luhn/1/) | 2 | `arithmetic-operators`, `for-loops` |
 | [Micro Blog](solutions/go/micro-blog/1/) | 2 | `runes` |
+| [Nucleotide Count](solutions/go/nucleotide-count/1/) | 2 | `errors`, `maps` |
 | [Reverse String](solutions/go/reverse-string/1/) | 2 | `runes` |
 | [Scrabble Score](solutions/go/scrabble-score/1/) | 2 | `for-loops`, `maps` |
 | [Space Age](solutions/go/space-age/1/) | 2 | `floating-point-numbers` |
